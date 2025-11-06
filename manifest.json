@@ -1,0 +1,10 @@
+{
+	"id": "list-to-canvas",
+	"name": "List to Canvas",
+	"version": "1.0.0",
+	"minAppVersion": "0.15.0",
+	"description": "Create canvas files from headings and lists with a central node and connected items",
+	"author": "Matthew Madeira",
+	"authorUrl": "https://github.com/yourusername",
+	"isDesktopOnly": false
+}
